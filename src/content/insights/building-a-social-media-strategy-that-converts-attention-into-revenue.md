@@ -3,7 +3,7 @@ title: "Building a Social Media Strategy That Converts Attention Into Revenue"
 category: "Strategy"
 readTime: 5
 date: 2026-11-03
-image: "https://images.unsplash.com/photo-1758691736980-c619fa4203bb?auto=format&fit=crop&w=1200&q=75"
+image: "/uploads/photo-1758691736980-c619fa4203bb.jpg"
 summary: "Connect each post to a step in the buying journey."
 ---
 

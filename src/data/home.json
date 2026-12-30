@@ -18,28 +18,28 @@
         "label": "Fitness",
         "figure": "+300%",
         "caption": "Return on ad spend, sample",
-        "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=75",
+        "image": "/uploads/photo-1517836357463-d25dfeac3438.jpg",
         "alt": "Fitness"
       },
       {
         "label": "Retail",
         "figure": "−20%",
         "caption": "Cost per lead, sample",
-        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=75",
+        "image": "/uploads/photo-1556742049-0cfed4f6a45d.jpg",
         "alt": "Retail"
       },
       {
         "label": "Lifestyle",
         "figure": "+45%",
         "caption": "Engagement, sample",
-        "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=75",
+        "image": "/uploads/photo-1483985988355-763728e1935b.jpg",
         "alt": "Lifestyle"
       },
       {
         "label": "Hospitality",
         "figure": "+60%",
         "caption": "Booking clicks, sample",
-        "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=75",
+        "image": "/uploads/photo-1517248135467-4c7edcad34c4.jpg",
         "alt": "Hospitality"
       }
     ],
@@ -64,11 +64,11 @@
     "heading": "We Don't Just Manage Social Media. We Build Brands People Remember.",
     "text": "Successful social media marketing requires more than frequent posting. It requires a clear strategy, distinctive creative, consistent execution, and an understanding of what motivates people to take action.",
     "firstImage": {
-      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=75",
+      "image": "/uploads/photo-1519389950473-47ba0277781c.jpg",
       "alt": "Creative team planning social content"
     },
     "secondImage": {
-      "image": "https://images.unsplash.com/photo-1758691736980-c619fa4203bb?auto=format&fit=crop&w=1200&q=75",
+      "image": "/uploads/photo-1758691736980-c619fa4203bb.jpg",
       "alt": "Team in a strategy session"
     },
     "imageBadge": "Strategy, creative and media in one team",
@@ -131,15 +131,15 @@
     "content": {
       "images": [
         {
-          "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=75",
+          "image": "/uploads/photo-1483985988355-763728e1935b.jpg",
           "alt": "Fashion campaign creative"
         },
         {
-          "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=75",
+          "image": "/uploads/photo-1517836357463-d25dfeac3438.jpg",
           "alt": "Fitness video frame"
         },
         {
-          "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=75",
+          "image": "/uploads/photo-1517248135467-4c7edcad34c4.jpg",
           "alt": "Restaurant brand content"
         }
       ],
@@ -160,7 +160,7 @@
       "text": "Track meaningful performance indicators and optimize campaigns based on real results."
     },
     "team": {
-      "image": "https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=1200&q=75",
+      "image": "/uploads/photo-1572021335469-31706a17aaef.jpg",
       "alt": "Colleagues collaborating",
       "title": "A Team Behind Your Brand.",
       "text": "Work with a dedicated team that treats your business objectives as its own."

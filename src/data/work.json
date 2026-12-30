@@ -21,11 +21,11 @@
       "title": "Building a consistent digital identity",
       "industry": "Lifestyle",
       "platforms": "Instagram, Pinterest",
-      "cover": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=75",
+      "cover": "/uploads/photo-1483985988355-763728e1935b.jpg",
       "alt": "Lifestyle Brand campaign",
       "gallery": [
-        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=75",
-        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+        "/uploads/photo-1441986300917-64674bd600d8.jpg",
+        "/uploads/photo-1758873268695-1b55590e507a.jpg"
       ],
       "challenge": "Posts looked unrelated to each other and the brand was hard to recognize.",
       "strategy": "A defined voice, three content pillars and one visual system.",
@@ -37,11 +37,11 @@
       "title": "Growing engagement through video",
       "industry": "Fitness",
       "platforms": "Instagram, TikTok",
-      "cover": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=75",
+      "cover": "/uploads/photo-1517836357463-d25dfeac3438.jpg",
       "alt": "Fitness Business campaign",
       "gallery": [
-        "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1200&q=75",
-        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+        "/uploads/photo-1605296867304-46d5465a13f1.jpg",
+        "/uploads/photo-1758873268695-1b55590e507a.jpg"
       ],
       "challenge": "Static class schedules drew little response.",
       "strategy": "Coach-led short videos answering real member questions.",
@@ -53,11 +53,11 @@
       "title": "Product discovery through paid social",
       "industry": "Retail",
       "platforms": "Meta, TikTok",
-      "cover": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=75",
+      "cover": "/uploads/photo-1556742049-0cfed4f6a45d.jpg",
       "alt": "E-commerce Brand campaign",
       "gallery": [
-        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=75",
-        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+        "/uploads/photo-1441986300917-64674bd600d8.jpg",
+        "/uploads/photo-1758873268695-1b55590e507a.jpg"
       ],
       "challenge": "New shoppers rarely discovered the product range.",
       "strategy": "Test creative angles, then fund the winners.",
@@ -69,11 +69,11 @@
       "title": "Visibility through content strategy",
       "industry": "Hospitality",
       "platforms": "Instagram, Facebook",
-      "cover": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=75",
+      "cover": "/uploads/photo-1566073771259-6a8506099945.jpg",
       "alt": "Hospitality Brand campaign",
       "gallery": [
-        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=75",
-        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+        "/uploads/photo-1517248135467-4c7edcad34c4.jpg",
+        "/uploads/photo-1758873268695-1b55590e507a.jpg"
       ],
       "challenge": "Quiet midweek periods and an inconsistent feed.",
       "strategy": "Seasonal storytelling tied to booking windows.",

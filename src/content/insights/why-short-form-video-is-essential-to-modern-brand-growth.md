@@ -3,7 +3,7 @@ title: "Why Short-Form Video Is Essential to Modern Brand Growth"
 category: "Video"
 readTime: 4
 date: 2026-12-08
-image: "https://images.unsplash.com/photo-1611784728558-6c7d9b409cdf?auto=format&fit=crop&w=1200&q=75"
+image: "/uploads/photo-1611784728558-6c7d9b409cdf.jpg"
 summary: "Short video lets new people meet your brand quickly."
 ---
 
