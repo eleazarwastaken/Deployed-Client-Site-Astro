@@ -3,7 +3,7 @@
     "badge": "Independent social media growth agency",
     "headline": "Turn your social presence into your",
     "highlight": "biggest growth channel.",
-    "text": "We help ambitious brands build attention, strengthen their digital presence, and convert social media engagement into meaningful business growth.",
+    "text": "We help small brands build attention, strengthen their digital presence, and convert social media engagement into meaningful business growth.",
     "primaryButton": {
       "label": "Let's Build Your Strategy",
       "href": "#contact"
@@ -109,7 +109,6 @@
       },
       {
         "number": 6,
-        "suffix": "",
         "label": "Platforms covered"
       }
     ]
