@@ -1,0 +1,854 @@
+# Pages CMS settings: https://pagescms.org/docs/
+media:
+  input: public/uploads
+  output: /uploads
+content:
+- name: home
+  label: Home page
+  type: file
+  path: src/data/home.json
+  operations:
+    create: false
+    rename: false
+    delete: false
+  fields:
+  - name: hero
+    label: 1. Top of page
+    type: object
+    fields:
+    - name: badge
+      label: Pill above the headline
+      type: string
+    - name: headline
+      label: Headline, first part
+      type: string
+    - name: highlight
+      label: Headline, highlighted part
+      type: string
+    - name: text
+      label: Introduction
+      type: text
+    - name: primaryButton
+      label: Main button
+      type: object
+      fields:
+      - name: label
+        label: Button text
+        type: string
+      - name: href
+        label: Button link
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+    - name: secondaryButton
+      label: Second button
+      type: object
+      fields:
+      - name: label
+        label: Button text
+        type: string
+      - name: href
+        label: Button link
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+    - name: trustText
+      label: Trust line
+      type: string
+    - name: tiles
+      label: Result tiles (4 looks best)
+      type: object
+      fields:
+      - name: label
+        label: Industry
+        type: string
+      - name: figure
+        label: Big figure
+        type: string
+      - name: caption
+        label: Figure caption
+        type: string
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+        description: Read aloud by screen readers. Say what the picture shows.
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+    - name: brandsTitle
+      label: Brand strip heading
+      type: string
+    - name: brands
+      label: Brand names
+      type: string
+      list: true
+    collapsible:
+      collapsed: true
+  - name: ticker
+    label: 2. Scrolling banner words
+    type: string
+    list: true
+  - name: about
+    label: 3. Who we are
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small label above the heading
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: firstImage
+      label: Left image
+      type: object
+      fields:
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+        description: Read aloud by screen readers. Say what the picture shows.
+    - name: secondImage
+      label: Right image
+      type: object
+      fields:
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+        description: Read aloud by screen readers. Say what the picture shows.
+    - name: imageBadge
+      label: Label over the images
+      type: string
+    - name: meters
+      label: Progress bars
+      type: object
+      fields:
+      - name: label
+        label: Text
+        type: string
+      - name: percent
+        label: Percent (0 to 100)
+        type: number
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+    - name: note
+      label: Small note under the bars
+      type: string
+    - name: button
+      label: Button
+      type: object
+      fields:
+      - name: label
+        label: Button text
+        type: string
+      - name: href
+        label: Button link
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+    - name: stats
+      label: Big numbers
+      type: object
+      fields:
+      - name: number
+        label: Number
+        type: number
+      - name: suffix
+        label: Symbol after the number
+        type: string
+        description: For example M+, x or +.
+      - name: label
+        label: Caption
+        type: string
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+    collapsible:
+      collapsed: true
+  - name: services
+    label: 4. Services heading
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small label above the heading
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Introduction
+      type: text
+    - name: expandLabel
+      label: Text of the “more” link on each service
+      type: string
+    collapsible:
+      collapsed: true
+  - name: why
+    label: 5. Why us
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small label above the heading
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: goals
+      label: 'Card 1: your goals'
+      type: object
+      fields:
+      - name: bigText
+        label: Large text
+        type: string
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+    - name: content
+      label: 'Card 2: content'
+      type: object
+      fields:
+      - name: images
+        label: Images (3 looks best)
+        type: object
+        fields:
+        - name: image
+          label: Image
+          type: image
+        - name: alt
+          label: Image description
+          type: string
+          description: Read aloud by screen readers. Say what the picture shows.
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.alt}'
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+    - name: data
+      label: 'Card 3: data'
+      type: object
+      fields:
+      - name: bars
+        label: Chart bar heights (0 to 100)
+        type: number
+        list: true
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+    - name: team
+      label: 'Card 4: team'
+      type: object
+      fields:
+      - name: image
+        label: Image
+        type: image
+      - name: alt
+        label: Image description
+        type: string
+        description: Read aloud by screen readers. Say what the picture shows.
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+    collapsible:
+      collapsed: true
+  - name: process
+    label: 6. Our process
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small label above the heading
+      type: string
+    - name: heading
+      label: Heading
+      type: text
+      description: Press Enter to start a new line.
+    - name: steps
+      label: Steps (4 looks best)
+      type: object
+      fields:
+      - name: title
+        label: Step title
+        type: string
+        description: May start with a symbol, such as ◎.
+      - name: text
+        label: Step description
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+    collapsible:
+      collapsed: true
+  - name: testimonials
+    label: 8. Testimonials
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small label above the heading
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Introduction
+      type: text
+    - name: note
+      label: Note after each client’s business
+      type: string
+      description: Leave empty to hide it.
+    - name: previousLabel
+      label: “Previous” button text
+      type: string
+    - name: nextLabel
+      label: “Next” button text
+      type: string
+    - name: items
+      label: Testimonials
+      type: object
+      fields:
+      - name: name
+        label: Client name
+        type: string
+      - name: business
+        label: Type of business
+        type: string
+      - name: quote
+        label: Quote
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.name}'
+    collapsible:
+      collapsed: true
+  - name: insights
+    label: 9. Articles heading
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small label above the heading
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Introduction
+      type: text
+    - name: readLabel
+      label: “Read article” link text
+      type: string
+    - name: minutesLabel
+      label: Word after the reading time
+      type: string
+    collapsible:
+      collapsed: true
+  - name: faq
+    label: 10. Questions and answers
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: items
+      label: Questions
+      type: object
+      fields:
+      - name: question
+        label: Question
+        type: string
+      - name: answer
+        label: Answer
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.question}'
+    collapsible:
+      collapsed: true
+  - name: cta
+    label: 11. Call-to-action banner
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small label above the heading
+      type: string
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: primaryButton
+      label: Main button
+      type: object
+      fields:
+      - name: label
+        label: Button text
+        type: string
+      - name: href
+        label: Button link
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+      - name: preselect
+        label: Service to pre-select in the contact form
+        type: string
+        description: Must match one of the “Service choices” below exactly.
+    - name: secondaryButton
+      label: Second button
+      type: object
+      fields:
+      - name: label
+        label: Button text
+        type: string
+      - name: href
+        label: Button link
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+    - name: note
+      label: Small note
+      type: string
+    collapsible:
+      collapsed: true
+  - name: contact
+    label: 12. Contact form
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text before the email address
+      type: text
+    - name: labels
+      label: Form labels
+      type: object
+      fields:
+      - name: name
+        label: Name field
+        type: string
+      - name: email
+        label: Email field
+        type: string
+      - name: company
+        label: Company field
+        type: string
+      - name: website
+        label: Website field
+        type: string
+      - name: websitePlaceholder
+        label: Website field hint
+        type: string
+      - name: service
+        label: Service menu
+        type: string
+      - name: budget
+        label: Budget menu
+        type: string
+      - name: details
+        label: Project details field
+        type: string
+      - name: choose
+        label: Empty menu choice
+        type: string
+      - name: submit
+        label: Send button
+        type: string
+    - name: serviceOptions
+      label: Service choices
+      type: string
+      list: true
+    - name: budgetOptions
+      label: Budget choices
+      type: string
+      list: true
+    - name: messages
+      label: Form messages
+      type: object
+      fields:
+      - name: required
+        label: Empty field
+        type: string
+      - name: badEmail
+        label: Invalid email
+        type: string
+      - name: badUrl
+        label: Invalid website
+        type: string
+      - name: check
+        label: Form has mistakes
+        type: string
+      - name: notConnected
+        label: Form not connected
+        type: string
+        description: '{email} is replaced with your email address.'
+      - name: sending
+        label: While sending
+        type: string
+      - name: sent
+        label: Sent successfully
+        type: string
+      - name: failed
+        label: Sending failed
+        type: string
+    collapsible:
+      collapsed: true
+- name: work
+  label: 7. Case studies
+  type: file
+  path: src/data/work.json
+  operations:
+    create: false
+    rename: false
+    delete: false
+  fields:
+  - name: eyebrow
+    label: Small label above the heading
+    type: string
+  - name: heading
+    label: Heading
+    type: string
+  - name: text
+    label: Introduction
+    type: text
+  - name: projects
+    label: Case studies
+    type: object
+    fields:
+    - name: name
+      label: Client or project name
+      type: string
+    - name: title
+      label: Headline
+      type: string
+    - name: industry
+      label: Industry
+      type: string
+    - name: platforms
+      label: Platforms
+      type: string
+    - name: cover
+      label: Cover image
+      type: image
+    - name: alt
+      label: Image description
+      type: string
+      description: Read aloud by screen readers. Say what the picture shows.
+    - name: gallery
+      label: Extra images in the pop-up
+      type: image
+      list: true
+    - name: challenge
+      label: Challenge
+      type: text
+    - name: strategy
+      label: Strategy
+      type: text
+    - name: execution
+      label: Creative execution
+      type: text
+      description: Also shown on the card.
+    - name: result
+      label: Result
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.name}'
+  - name: labels
+    label: Button and heading text
+    type: object
+    fields:
+    - name: metric
+      label: Word before the result on each card
+      type: string
+    - name: view
+      label: “View case study” link
+      type: string
+    - name: popupEyebrow
+      label: Pop-up small label
+      type: string
+    - name: overview
+      label: Overview heading
+      type: string
+    - name: challenge
+      label: Challenge heading
+      type: string
+    - name: strategy
+      label: Strategy heading
+      type: string
+    - name: execution
+      label: Execution heading
+      type: string
+    - name: results
+      label: Results heading
+      type: string
+    - name: previous
+      label: Previous image button
+      type: string
+    - name: next
+      label: Next image button
+      type: string
+    - name: counter
+      label: Image counter
+      type: string
+      description: '{n} is the current image and {total} the number of images.'
+    collapsible:
+      collapsed: true
+- name: services
+  label: Services
+  type: collection
+  path: src/content/services
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - label
+    - order
+    primary: title
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: title
+    label: Service name
+    type: string
+    required: true
+  - name: label
+    label: Category label
+    type: string
+  - name: summary
+    label: Short description
+    type: text
+  - name: detail
+    label: Extra detail (shown when expanded)
+    type: text
+  - name: icon
+    label: Icon
+    type: select
+    options:
+      values:
+      - value: management
+        label: Speech bubble
+      - value: camera
+        label: Camera
+      - value: megaphone
+        label: Megaphone
+      - value: compass
+        label: Compass
+      - value: video
+        label: Video
+      - value: chart
+        label: Chart
+  - name: image
+    label: Image
+    type: image
+  - name: highlight
+    label: Highlight this card
+    type: boolean
+  - name: order
+    label: Position (1 appears first)
+    type: number
+- name: insights
+  label: Articles
+  type: collection
+  path: src/content/insights
+  filename: '{primary}.md'
+  view:
+    fields:
+    - title
+    - category
+    - date
+    primary: title
+    default:
+      sort: date
+      order: desc
+  fields:
+  - name: title
+    label: Article title
+    type: string
+    required: true
+  - name: category
+    label: Category
+    type: string
+  - name: readTime
+    label: Reading time in minutes
+    type: number
+  - name: date
+    label: Publish date
+    type: date
+    required: true
+    description: The newest article is shown largest.
+  - name: image
+    label: Cover image
+    type: image
+  - name: summary
+    label: Short summary
+    type: text
+  - name: body
+    label: Article text
+    type: rich-text
+- name: global
+  label: Header, footer and site settings
+  type: file
+  path: src/data/global.json
+  operations:
+    create: false
+    rename: false
+    delete: false
+  fields:
+  - name: brandName
+    label: Business name in the logo
+    type: string
+  - name: seo
+    label: Search engines and browser tab
+    type: object
+    fields:
+    - name: title
+      label: Page title
+      type: string
+    - name: description
+      label: Search result description
+      type: text
+  - name: email
+    label: Contact email
+    type: string
+  - name: header
+    label: Top menu
+    type: object
+    fields:
+    - name: links
+      label: Menu links
+      type: object
+      fields:
+      - name: label
+        label: Link text
+        type: string
+      - name: href
+        label: Link address
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+    - name: button
+      label: Menu button
+      type: object
+      fields:
+      - name: label
+        label: Button text
+        type: string
+      - name: href
+        label: Button link
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+    collapsible:
+      collapsed: true
+  - name: footer
+    label: Footer
+    type: object
+    fields:
+    - name: tagline
+      label: Short description
+      type: text
+    - name: social
+      label: Social media links
+      type: object
+      fields:
+      - name: label
+        label: Link text
+        type: string
+      - name: href
+        label: Link address
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+    - name: servicesTitle
+      label: Services column heading
+      type: string
+    - name: serviceLinks
+      label: Services column links
+      type: object
+      fields:
+      - name: label
+        label: Link text
+        type: string
+      - name: href
+        label: Link address
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+    - name: exploreTitle
+      label: Explore column heading
+      type: string
+    - name: exploreLinks
+      label: Explore column links
+      type: object
+      fields:
+      - name: label
+        label: Link text
+        type: string
+      - name: href
+        label: Link address
+        type: string
+        description: 'Use #about, #services, #results, #process, #insights or #contact to jump to a section, or a full https:// address.'
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+    - name: copyright
+      label: Copyright line (the year is added automatically)
+      type: string
+    - name: backToTop
+      label: “Back to top” text
+      type: string
+    collapsible:
+      collapsed: true
+  - name: legal
+    label: Legal pop-ups (privacy, terms)
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: body
+      label: Text
+      type: text
+      description: Leave an empty line between paragraphs.
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.title}'
+  - name: popupClose
+    label: “Close” button on pop-ups
+    type: string

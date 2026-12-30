@@ -1,0 +1,8 @@
+---
+import home from '../data/home.json';
+const h = home.hero;
+---
+<section id="home" class="dk"><div class="w"><span class="pill">{h.badge}</span><h1>{h.headline} <mark>{h.highlight}</mark></h1><p>{h.text}</p>
+<div class="row"><a class="b" href={h.primaryButton.href}>{h.primaryButton.label}</a><a class="b o" href={h.secondaryButton.href}>{h.secondaryButton.label}</a></div><div class="trust"><i></i><i></i><i></i><span>{h.trustText}</span></div>
+<div class="stage">{(h.tiles ?? []).map((t) => <div class="tile ph">{t.image && <img src={t.image} alt={t.alt}>}<em>{t.label}</em><b>{t.figure}<small>{t.caption}</small></b></div>)}</div></div>
+<div class="w logos"><span class="k">{h.brandsTitle}</span><div>{(h.brands ?? []).map((b) => <span>{b}</span>)}</div></div></section>

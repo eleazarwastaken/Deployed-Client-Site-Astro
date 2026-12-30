@@ -1,0 +1,84 @@
+{
+  "eyebrow": "Selected work",
+  "heading": "Creative Work. Real Business Ambitions.",
+  "text": "Explore examples of the strategies, creative direction, and campaigns that help brands stand out. Concept projects; all figures are samples.",
+  "labels": {
+    "metric": "Sample metric",
+    "view": "View Case Study →",
+    "popupEyebrow": "Concept case study",
+    "overview": "Project overview",
+    "challenge": "Challenge",
+    "strategy": "Strategy",
+    "execution": "Creative execution",
+    "results": "Results (sample figures)",
+    "previous": "Previous",
+    "next": "Next",
+    "counter": "Image {n} of {total}"
+  },
+  "projects": [
+    {
+      "name": "Lifestyle Brand",
+      "title": "Building a consistent digital identity",
+      "industry": "Lifestyle",
+      "platforms": "Instagram, Pinterest",
+      "cover": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=75",
+      "alt": "Lifestyle Brand campaign",
+      "gallery": [
+        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "challenge": "Posts looked unrelated to each other and the brand was hard to recognize.",
+      "strategy": "A defined voice, three content pillars and one visual system.",
+      "execution": "Art-directed shoots and reusable templates.",
+      "result": "+42% profile visits"
+    },
+    {
+      "name": "Fitness Business",
+      "title": "Growing engagement through video",
+      "industry": "Fitness",
+      "platforms": "Instagram, TikTok",
+      "cover": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=75",
+      "alt": "Fitness Business campaign",
+      "gallery": [
+        "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "challenge": "Static class schedules drew little response.",
+      "strategy": "Coach-led short videos answering real member questions.",
+      "execution": "Weekly filming blocks, strong hooks and captions.",
+      "result": "2.6x video saves"
+    },
+    {
+      "name": "E-commerce Brand",
+      "title": "Product discovery through paid social",
+      "industry": "Retail",
+      "platforms": "Meta, TikTok",
+      "cover": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=75",
+      "alt": "E-commerce Brand campaign",
+      "gallery": [
+        "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "challenge": "New shoppers rarely discovered the product range.",
+      "strategy": "Test creative angles, then fund the winners.",
+      "execution": "Creator-style demos and product carousels.",
+      "result": "3.1x return on ad spend"
+    },
+    {
+      "name": "Hospitality Brand",
+      "title": "Visibility through content strategy",
+      "industry": "Hospitality",
+      "platforms": "Instagram, Facebook",
+      "cover": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=75",
+      "alt": "Hospitality Brand campaign",
+      "gallery": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=75",
+        "https://images.unsplash.com/photo-1758873268695-1b55590e507a?auto=format&fit=crop&w=1200&q=75"
+      ],
+      "challenge": "Quiet midweek periods and an inconsistent feed.",
+      "strategy": "Seasonal storytelling tied to booking windows.",
+      "execution": "Guest-view video and local features.",
+      "result": "+27% booking clicks"
+    }
+  ]
+}

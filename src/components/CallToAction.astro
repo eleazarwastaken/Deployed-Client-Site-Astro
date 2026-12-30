@@ -1,0 +1,5 @@
+---
+import home from '../data/home.json';
+const c = home.cta;
+---
+<section class="cta"><div class="w"><span class="k" style="color:#fff">{c.eyebrow}</span><h2>{c.heading}</h2><p>{c.text}</p><div class="row"><a class="b" href={c.primaryButton.href} data-need={c.primaryButton.preselect || undefined}>{c.primaryButton.label}</a><a class="b o" href={c.secondaryButton.href}>{c.secondaryButton.label}</a></div><p><small>{c.note}</small></p></div></section>

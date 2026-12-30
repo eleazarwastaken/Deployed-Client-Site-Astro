@@ -1,0 +1,307 @@
+{
+  "hero": {
+    "badge": "Independent social media growth agency",
+    "headline": "Turn your social presence into your",
+    "highlight": "biggest growth channel.",
+    "text": "We help ambitious brands build attention, strengthen their digital presence, and convert social media engagement into meaningful business growth.",
+    "primaryButton": {
+      "label": "Let's Build Your Strategy",
+      "href": "#contact"
+    },
+    "secondaryButton": {
+      "label": "Explore Our Work",
+      "href": "#results"
+    },
+    "trustText": "✦ Trusted by ambitious brands.",
+    "tiles": [
+      {
+        "label": "Fitness",
+        "figure": "+300%",
+        "caption": "Return on ad spend, sample",
+        "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=75",
+        "alt": "Fitness"
+      },
+      {
+        "label": "Retail",
+        "figure": "−20%",
+        "caption": "Cost per lead, sample",
+        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=75",
+        "alt": "Retail"
+      },
+      {
+        "label": "Lifestyle",
+        "figure": "+45%",
+        "caption": "Engagement, sample",
+        "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=75",
+        "alt": "Lifestyle"
+      },
+      {
+        "label": "Hospitality",
+        "figure": "+60%",
+        "caption": "Booking clicks, sample",
+        "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=75",
+        "alt": "Hospitality"
+      }
+    ],
+    "brandsTitle": "Brands we help move forward",
+    "brands": [
+      "NORTHFOLD",
+      "juniper&co",
+      "KINETIQ",
+      "Marlowe",
+      "OAKHAUS"
+    ]
+  },
+  "ticker": [
+    "Social strategy",
+    "Short-form video",
+    "Paid social",
+    "Content production",
+    "Analytics"
+  ],
+  "about": {
+    "eyebrow": "Who we are",
+    "heading": "We Don't Just Manage Social Media. We Build Brands People Remember.",
+    "text": "Successful social media marketing requires more than frequent posting. It requires a clear strategy, distinctive creative, consistent execution, and an understanding of what motivates people to take action.",
+    "firstImage": {
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=75",
+      "alt": "Creative team planning social content"
+    },
+    "secondImage": {
+      "image": "https://images.unsplash.com/photo-1758691736980-c619fa4203bb?auto=format&fit=crop&w=1200&q=75",
+      "alt": "Team in a strategy session"
+    },
+    "imageBadge": "Strategy, creative and media in one team",
+    "meters": [
+      {
+        "label": "Strategy before execution.",
+        "percent": 90
+      },
+      {
+        "label": "Creative built for attention.",
+        "percent": 85
+      },
+      {
+        "label": "Performance measured against business objectives.",
+        "percent": 80
+      }
+    ],
+    "note": "Bars and figures are illustrative.",
+    "button": {
+      "label": "Discover Our Approach",
+      "href": "#process"
+    },
+    "stats": [
+      {
+        "number": 3.2,
+        "suffix": "M+",
+        "label": "Views generated"
+      },
+      {
+        "number": 4.8,
+        "suffix": "x",
+        "label": "Campaign return"
+      },
+      {
+        "number": 120,
+        "suffix": "+",
+        "label": "Assets a month"
+      },
+      {
+        "number": 6,
+        "suffix": "",
+        "label": "Platforms covered"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "heading": "Creative Strategy. Consistent Execution. Measurable Growth.",
+    "text": "One team for strategy, production, publishing, paid media and reporting, so every post and every dollar works toward the same goal.",
+    "expandLabel": "Explore Service →"
+  },
+  "why": {
+    "eyebrow": "The difference",
+    "heading": "Your Growth Deserves More Than a Generic Strategy.",
+    "goals": {
+      "bigText": "Your goals first.",
+      "title": "Built Around Your Business.",
+      "text": "Every campaign begins with understanding your audience, objectives, positioning, and competitive environment."
+    },
+    "content": {
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=75",
+          "alt": "Fashion campaign creative"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=75",
+          "alt": "Fitness video frame"
+        },
+        {
+          "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=75",
+          "alt": "Restaurant brand content"
+        }
+      ],
+      "title": "Content Worth Stopping For.",
+      "text": "Distinctive creative designed to capture attention and communicate your brand's value."
+    },
+    "data": {
+      "bars": [
+        30,
+        45,
+        40,
+        60,
+        55,
+        80,
+        95
+      ],
+      "title": "Decisions Backed by Data.",
+      "text": "Track meaningful performance indicators and optimize campaigns based on real results."
+    },
+    "team": {
+      "image": "https://images.unsplash.com/photo-1572021335469-31706a17aaef?auto=format&fit=crop&w=1200&q=75",
+      "alt": "Colleagues collaborating",
+      "title": "A Team Behind Your Brand.",
+      "text": "Work with a dedicated team that treats your business objectives as its own."
+    }
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "heading": "A Clear Process. A Stronger Brand.\nBetter Outcomes.",
+    "steps": [
+      {
+        "title": "⌕ Discover",
+        "text": "We learn about your business, audience, goals, existing digital presence and competitors."
+      },
+      {
+        "title": "◎ Strategize",
+        "text": "We develop your strategy, content direction, platform priorities and campaign objectives."
+      },
+      {
+        "title": "▶ Create & Execute",
+        "text": "We develop content, manage publishing, launch campaigns and keep communication consistent."
+      },
+      {
+        "title": "↗ Analyze & Optimize",
+        "text": "We review performance, identify opportunities and refine the strategy."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Client experiences",
+    "heading": "Great Partnerships Create Great Outcomes.",
+    "text": "Sample testimonials. Replace with genuine client feedback before publishing.",
+    "note": "Sample testimonial",
+    "previousLabel": "Previous",
+    "nextLabel": "Next",
+    "items": [
+      {
+        "name": "Jordan Ellis",
+        "business": "Boutique retail",
+        "quote": "We finally have a plan we understand, and content that feels like us."
+      },
+      {
+        "name": "Priya Raman",
+        "business": "Fitness studio",
+        "quote": "The video ideas were practical to film and our members started responding."
+      },
+      {
+        "name": "Marcus Bell",
+        "business": "Hospitality",
+        "quote": "Reporting is clear. We know what is being tested and why."
+      }
+    ]
+  },
+  "insights": {
+    "eyebrow": "The insights",
+    "heading": "Stay Ahead of the Social Media Curve.",
+    "text": "Explore practical insights, creative strategies, and ideas to help your brand compete and grow.",
+    "readLabel": "Read Article →",
+    "minutesLabel": "min"
+  },
+  "faq": {
+    "heading": "Everything You Need to Know Before Getting Started.",
+    "items": [
+      {
+        "question": "What services does your social media marketing agency provide?",
+        "answer": "Management, content production, paid advertising, brand strategy, short-form video and analytics, together or individually."
+      },
+      {
+        "question": "Which social media platforms do you work with?",
+        "answer": "Instagram, TikTok, Facebook, LinkedIn, YouTube Shorts and Pinterest. We recommend only those your audience uses."
+      },
+      {
+        "question": "How long does it take to see results?",
+        "answer": "Paid campaigns produce data within weeks. Organic growth usually needs three to six months, and results are never guaranteed."
+      },
+      {
+        "question": "Do you create the content as well as manage the accounts?",
+        "answer": "Yes. We plan, produce, publish and manage, with your approval before anything goes live."
+      },
+      {
+        "question": "Do you offer paid advertising management?",
+        "answer": "Yes. We handle setup, testing and optimization. Ad spend is separate from our fee."
+      },
+      {
+        "question": "How much does social media marketing cost?",
+        "answer": "It depends on platforms, content volume and ad management. You get a written scope and price after a first conversation."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Ready to get started?",
+    "heading": "Your Next Stage of Growth Starts With a Conversation.",
+    "text": "Tell us where your business is headed. We'll help you identify opportunities and build a social media strategy designed around your goals.",
+    "primaryButton": {
+      "label": "Book Your Strategy Call",
+      "href": "#contact",
+      "preselect": "Strategy call"
+    },
+    "secondaryButton": {
+      "label": "Send Us a Message",
+      "href": "#contact"
+    },
+    "note": "No pressure. Just a conversation about your business."
+  },
+  "contact": {
+    "heading": "Tell us about your business.",
+    "text": "Ask for a strategy call or send a message. Email:",
+    "labels": {
+      "name": "Full name",
+      "email": "Business email",
+      "company": "Company name",
+      "website": "Website URL (optional)",
+      "websitePlaceholder": "https://",
+      "service": "Service required",
+      "budget": "Monthly marketing budget",
+      "details": "Project details",
+      "choose": "Choose one",
+      "submit": "Send request"
+    },
+    "serviceOptions": [
+      "Strategy call",
+      "Social media management",
+      "Content creation",
+      "Paid advertising",
+      "Brand strategy",
+      "Analytics"
+    ],
+    "budgetOptions": [
+      "Under $2,500",
+      "$2,500–$5,000",
+      "$5,000–$10,000",
+      "$10,000+"
+    ],
+    "messages": {
+      "required": "This field is required.",
+      "badEmail": "Enter a valid email address.",
+      "badUrl": "Start the address with https://",
+      "check": "Check the highlighted fields.",
+      "notConnected": "Not sent: this form is not connected yet. Please email {email}.",
+      "sending": "Sending…",
+      "sent": "Message sent. We will reply by email.",
+      "failed": "Your message was not sent. Try again or email us."
+    }
+  }
+}

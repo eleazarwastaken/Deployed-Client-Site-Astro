@@ -1,0 +1,5 @@
+---
+import home from '../data/home.json';
+const text = (home.ticker ?? []).map((t) => `${t} ✦ `).join('').repeat(8);
+---
+<div class="tick" aria-hidden="true"><div id="tick">{text}</div></div>

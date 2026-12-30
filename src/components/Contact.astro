@@ -1,0 +1,13 @@
+---
+import home from '../data/home.json';
+import global from '../data/global.json';
+const c = home.contact;
+const l = c.labels;
+const messages = JSON.stringify(
+  Object.fromEntries(Object.entries(c.messages).map(([key, value]) => [key, value.replaceAll('{email}', global.email)])),
+);
+---
+<section id="contact"><div class="w two" style="align-items:start"><div><h2>{c.heading}</h2><p class="s">{c.text} <a href={`mailto:${global.email}`}>{global.email}</a></p></div>
+<form id="form" novalidate data-messages={messages}><label>{l.name}<input name="name" required autocomplete="name"><em></em></label><label>{l.email}<input name="email" type="email" required autocomplete="email"><em></em></label><label>{l.company}<input name="company" required><em></em></label><label>{l.website}<input name="url" type="url" placeholder={l.websitePlaceholder}><em></em></label>
+<label>{l.service}<select name="need" required><option value="">{l.choose}</option>{(c.serviceOptions ?? []).map((o) => <option>{o}</option>)}</select><em></em></label><label>{l.budget}<select name="budget" required><option value="">{l.choose}</option>{(c.budgetOptions ?? []).map((o) => <option>{o}</option>)}</select><em></em></label>
+<label class="full">{l.details}<textarea name="details" rows="5" required></textarea><em></em></label><button class="b full">{l.submit}</button><p id="status" class="full" role="status"></p></form></div></section>

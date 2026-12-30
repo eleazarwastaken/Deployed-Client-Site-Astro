@@ -1,0 +1,5 @@
+---
+import home from '../data/home.json';
+const p = home.process;
+---
+<section id="process" class="dk"><div class="w"><span class="k">{p.eyebrow}</span><h2>{p.heading.split('\n').map((line, i) => <>{i > 0 && <br />}{line}</>)}</h2><div class="gr steps" id="steps">{(p.steps ?? []).map((s, i) => <div class="r" style={`transition-delay:${(i * 0.12).toFixed(2)}s`}><b>{String(i + 1).padStart(2, '0')}</b><h3>{s.title}</h3><p class="s">{s.text}</p></div>)}</div></div></section>

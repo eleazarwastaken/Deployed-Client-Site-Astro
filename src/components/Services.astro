@@ -1,0 +1,7 @@
+---
+import home from '../data/home.json';
+import { getServices, icons } from '../lib/content';
+const s = home.services;
+const services = await getServices();
+---
+<section id="services" class="dk"><div class="w"><div class="two"><div><span class="k">{s.eyebrow}</span><h2>{s.heading}</h2></div><p class="s">{s.text}</p></div><div class="gr g3" id="svc">{services.map(({ data: d }) => <div class:list={['card svc r', { hi: d.highlight }]}><div class="ph">{d.image && <img loading="lazy" alt="" src={d.image}>}</div><svg viewBox="0 0 24 24"><path d={icons[d.icon] ?? icons.management}/></svg><span class="k">{d.label}</span><h3>{d.title}</h3><p class="s">{d.summary}</p><details><summary>{s.expandLabel}</summary><p>{d.detail}</p></details></div>)}</div></div></section>

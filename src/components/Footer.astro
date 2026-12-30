@@ -1,0 +1,8 @@
+---
+import global from '../data/global.json';
+const { brandName, email, footer: f, legal } = global;
+---
+<footer class="dk"><div class="w"><div class="top"><div><a class="logo" href="#home">{brandName}</a><p class="s">{f.tagline}</p><div class="soc">{(f.social ?? []).map((l) => <a href={l.href} target="_blank" rel="noopener">{l.label}</a>)}</div><a href={`mailto:${email}`}>{email}</a></div>
+<div><b>{f.servicesTitle}</b>{(f.serviceLinks ?? []).map((l) => <a href={l.href}>{l.label}</a>)}</div>
+<div><b>{f.exploreTitle}</b>{(f.exploreLinks ?? []).map((l) => <a href={l.href}>{l.label}</a>)}{(legal ?? []).map((p, i) => <button data-legal={i}>{p.title}</button>)}</div></div>
+<div class="end"><span>© <span id="yr"></span> {f.copyright}</span><a href="#home">{f.backToTop}</a></div></div></footer>

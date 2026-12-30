@@ -1,0 +1,4 @@
+---
+import work from '../data/work.json';
+---
+<section id="results"><div class="w"><span class="k">{work.eyebrow}</span><h2>{work.heading}</h2><p class="s">{work.text}</p><div class="gr work" id="work">{(work.projects ?? []).map((p, i) => <article class="r"><div class="ph">{p.cover && <img loading="lazy" src={p.cover} alt={p.alt}>}</div><span class="k">{p.industry} / {p.platforms}</span><h3>{p.name}: {p.title}</h3><p class="s">{p.execution} {work.labels.metric}: {p.result}.</p><button data-case={i}>{work.labels.view}</button></article>)}</div></div></section>

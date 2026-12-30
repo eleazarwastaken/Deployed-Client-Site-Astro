@@ -1,0 +1,9 @@
+---
+import home from '../data/home.json';
+const y = home.why;
+---
+<section id="why"><div class="w"><div style="text-align:center"><span class="k">{y.eyebrow}</span><h2>{y.heading}</h2></div><div class="gr bento">
+<div class="r"><div class="big">{y.goals.bigText}</div><div><h3>{y.goals.title}</h3><p class="s">{y.goals.text}</p></div></div>
+<div class="r"><div class="col">{(y.content.images ?? []).map((i) => <div class="ph">{i.image && <img loading="lazy" src={i.image} alt={i.alt}>}</div>)}</div><div><h3>{y.content.title}</h3><p class="s">{y.content.text}</p></div></div>
+<div class="r card"><div class="bars" style="height:120px">{(y.data.bars ?? []).map((b) => <i style={`height:${b}%`}></i>)}</div><div><h3>{y.data.title}</h3><p style="color:var(--m)">{y.data.text}</p></div></div>
+<div class="r grad"><div class="col"><div class="ph" style="grid-column:1/-1">{y.team.image && <img loading="lazy" src={y.team.image} alt={y.team.alt}>}</div></div><div><h3>{y.team.title}</h3><p>{y.team.text}</p></div></div></div></div></section>

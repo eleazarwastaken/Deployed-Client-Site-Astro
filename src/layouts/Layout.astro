@@ -1,0 +1,20 @@
+---
+import '../styles/global.css';
+import global from '../data/global.json';
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{global.seo.title}</title>
+{global.seo.description && <meta name="description" content={global.seo.description}>}
+<meta name="claude:search" content="A one-page website for a sample social media marketing agency called Voltline, with services, case studies, testimonials, articles, FAQ and a contact form. Dark editorial design with violet accents.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<slot />
+<script>
+  import '../scripts/main.js';
+</script>
+</body>
+</html>

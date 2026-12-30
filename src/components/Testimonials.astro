@@ -1,0 +1,5 @@
+---
+import home from '../data/home.json';
+const t = home.testimonials;
+---
+<section class="dk"><div class="w"><span class="k">{t.eyebrow}</span><h2>{t.heading}</h2><p class="s">{t.text}</p><div class="track" id="track" tabindex="0">{(t.items ?? []).map((q) => <figure class="card"><div aria-label="Five stars" style="color:var(--vl)">★★★★★</div><p>“{q.quote}”</p><figcaption><span class="av">{q.name?.[0]}</span><span><b>{q.name}</b><br><small>{q.business}{t.note && ` · ${t.note}`}</small></span></figcaption></figure>)}</div><div class="row"><button class="b o" data-slide="-1">{t.previousLabel}</button><button class="b o" data-slide="1">{t.nextLabel}</button></div></div></section>

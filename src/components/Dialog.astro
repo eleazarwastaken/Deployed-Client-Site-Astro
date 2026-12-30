@@ -1,0 +1,35 @@
+---
+import { render } from 'astro:content';
+import global from '../data/global.json';
+import work from '../data/work.json';
+import { getPosts, formatDate } from '../lib/content';
+const l = work.labels;
+const posts = await Promise.all(
+  (await getPosts()).map(async (post) => ({ ...post.data, Content: (await render(post)).Content })),
+);
+---
+<dialog id="dlg" aria-labelledby="dt" data-close-label={global.popupClose}></dialog>
+
+{(work.projects ?? []).map((p, i) => (
+  <template id={`case-${i}`}>
+    <span class="k">{l.popupEyebrow} / {p.platforms}</span><h2 id="dt">{p.name}</h2>
+    <div class="ph hero"><img id="gi" alt={`${p.name} project`} data-gallery={JSON.stringify([p.cover, ...(p.gallery ?? [])].filter(Boolean))}></div>
+    <div><button class="b o" data-go="-1">{l.previous}</button> <button class="b o" data-go="1">{l.next}</button> <span id="gc" data-label={l.counter}></span></div>
+    {[[l.overview, p.title], [l.challenge, p.challenge], [l.strategy, p.strategy], [l.execution, p.execution], [l.results, p.result]].map(([heading, text]) => <><h3>{heading}</h3><p>{text}</p></>)}
+  </template>
+))}
+
+{posts.map((p, i) => (
+  <template id={`post-${i}`}>
+    <span class="k">{p.category} / {formatDate(p.date)}</span><h2 id="dt">{p.title}</h2>
+    <div class="ph hero">{p.image && <img src={p.image} alt="">}</div>
+    <div class="post-body"><p.Content /></div>
+  </template>
+))}
+
+{(global.legal ?? []).map((p, i) => (
+  <template id={`legal-${i}`}>
+    <h2 id="dt">{p.title}</h2>
+    <div class="post-body">{(p.body ?? '').split(/\n\s*\n/).map((text) => <p>{text}</p>)}</div>
+  </template>
+))}

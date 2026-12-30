@@ -1,0 +1,5 @@
+---
+import home from '../data/home.json';
+const a = home.about;
+---
+<section id="about"><div class="w two"><div class="collage r">{[a.firstImage, a.secondImage].map((i) => <div class="ph">{i.image && <img loading="lazy" src={i.image} alt={i.alt}>}</div>)}<span>{a.imageBadge}</span></div><div class="r"><span class="k">{a.eyebrow}</span><h2>{a.heading}</h2><p class="s" style="margin-top:20px">{a.text}</p>{(a.meters ?? []).map((m) => <div class="meter">{m.label}<span>{m.percent}%</span><i><u style={`width:${m.percent}%`}></u></i></div>)}<small class="s">{a.note}</small><div class="row"><a class="b" href={a.button.href}>{a.button.label}</a></div></div></div><div class="w stats">{(a.stats ?? []).map((s) => <div><b data-n={s.number} data-s={s.suffix ?? ''}>{s.number}{s.suffix}</b>{s.label}</div>)}</div></section>

@@ -1,0 +1,7 @@
+---
+import home from '../data/home.json';
+import { getPosts, formatDate } from '../lib/content';
+const t = home.insights;
+const posts = await getPosts();
+---
+<section id="insights"><div class="w"><span class="k">{t.eyebrow}</span><h2>{t.heading}</h2><p class="s">{t.text}</p><div class="gr blog" id="blog">{posts.map(({ data: d }, i) => <article class="r"><div class="ph">{d.image && <img loading="lazy" src={d.image} alt="">}</div><span class="k">{d.category} / {d.readTime} {t.minutesLabel} / {formatDate(d.date)}</span><h3>{d.title}</h3><p class="s">{d.summary}</p><button data-post={i}>{t.readLabel}</button></article>)}</div></div></section>

@@ -1,0 +1,124 @@
+{
+  "brandName": "voltline",
+  "seo": {
+    "title": "Voltline | Social media growth agency",
+    "description": "Social strategy and creative built around business growth."
+  },
+  "email": "hello@example.com",
+  "header": {
+    "links": [
+      {
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Results",
+        "href": "#results"
+      },
+      {
+        "label": "Insights",
+        "href": "#insights"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "button": {
+      "label": "Book a Strategy Call",
+      "href": "#contact"
+    }
+  },
+  "footer": {
+    "tagline": "Social strategy and creative built around business growth.",
+    "social": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com"
+      },
+      {
+        "label": "Facebook",
+        "href": "https://www.facebook.com"
+      },
+      {
+        "label": "TikTok",
+        "href": "https://www.tiktok.com"
+      }
+    ],
+    "servicesTitle": "Our Services",
+    "serviceLinks": [
+      {
+        "label": "Social Media Management",
+        "href": "#services"
+      },
+      {
+        "label": "Content Creation",
+        "href": "#services"
+      },
+      {
+        "label": "Paid Advertising",
+        "href": "#services"
+      },
+      {
+        "label": "Brand Strategy",
+        "href": "#services"
+      },
+      {
+        "label": "Video Production",
+        "href": "#services"
+      },
+      {
+        "label": "Analytics",
+        "href": "#services"
+      }
+    ],
+    "exploreTitle": "Explore",
+    "exploreLinks": [
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Our Process",
+        "href": "#process"
+      },
+      {
+        "label": "Portfolio",
+        "href": "#results"
+      },
+      {
+        "label": "Insights",
+        "href": "#insights"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ],
+    "copyright": "Voltline. All rights reserved.",
+    "backToTop": "Back to top ↑"
+  },
+  "legal": [
+    {
+      "title": "Privacy Policy",
+      "body": "Placeholder text. Add your reviewed privacy policy before publishing this site."
+    },
+    {
+      "title": "Terms of Service",
+      "body": "Placeholder text. Add your reviewed terms of service before publishing this site."
+    }
+  ],
+  "popupClose": "Close ✕"
+}

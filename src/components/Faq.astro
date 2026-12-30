@@ -1,0 +1,5 @@
+---
+import home from '../data/home.json';
+const f = home.faq;
+---
+<section class="dk"><div class="w faq" id="faq"><h2 style="text-align:center;margin-bottom:36px">{f.heading}</h2>{(f.items ?? []).map((q, i) => <div class:list={['q', { open: i === 0 }]}><button aria-expanded={i === 0 ? 'true' : 'false'} aria-controls={`a${i}`}>{q.question}<span aria-hidden="true">+</span></button><div class="a" id={`a${i}`}><div><p>{q.answer}</p></div></div></div>)}</div></section>
